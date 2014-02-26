@@ -6,7 +6,7 @@ Please update with activities (e.g. meetings, talks, meals) related to getdns ap
 
 ### SUNDAY, March 2, 2014
 
-* Potential lunch with app developers
+
 
 ### MONDAY, March 3, 2014
 
@@ -14,16 +14,13 @@ Please update with activities (e.g. meetings, talks, meals) related to getdns ap
 
 ### TUESDAY, March 4, 2014
 
-* Potential lunch with app developers
 * Dinner/strategy session with team, Location: TBD
 
 ### WEDNESDAY, March 5, 2014
 
-* Potential lunch with app developers
 
 ### THURSDAY, March 6, 2014
 
-* Potential lunch with app developers
 
 ### FRIDAY, March 7, 2014
 
