@@ -1,4 +1,4 @@
-This page documents build instructions for various platforms.  It is assumed the code is checked out and gcc is installed. 
+This page documents build instructions for various platforms.  It is assumed the code is checked out and gcc is installed.
 
 Centos/RHEL 6.4 and 6.5
 -----------------------
@@ -22,7 +22,9 @@ make
 sudo make install
 ```
 
+OSX
+---
 
-
+We recommend building and installing via [Homebrew](http://brew.sh/) via `brew install getdns`.
 
 
