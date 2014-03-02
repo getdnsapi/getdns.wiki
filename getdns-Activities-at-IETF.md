@@ -2,7 +2,8 @@ Please update with activities (e.g. meetings, talks, meals) related to getdns ap
 
 ### SUNDAY, March 2, 2014
 
-* APPAREA slide set due
+* APPAREA slide set due - review by 8 PM UTC (set includes material for APPAREA, INTAREA and 
+  submission but not preso in DNSOP)
 
 ### MONDAY, March 3, 2014
 
@@ -10,6 +11,7 @@ Please update with activities (e.g. meetings, talks, meals) related to getdns ap
 
 ### TUESDAY, March 4, 2014
 
+* Presentation in INTAREA meeting
 * Dinner/strategy session with team, time/location: TBD
 
 ### WEDNESDAY, March 5, 2014
