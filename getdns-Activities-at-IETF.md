@@ -12,7 +12,7 @@ Please update with activities (e.g. meetings, talks, meals) related to getdns ap
 ### TUESDAY, March 4, 2014
 
 * Presentation in INTAREA meeting
-* Dinner/strategy session with team, time/location: TBD
+* Dinner/strategy session with team, Waterloo Room, 18:45
 
 ### WEDNESDAY, March 5, 2014
 
@@ -20,4 +20,5 @@ Please update with activities (e.g. meetings, talks, meals) related to getdns ap
 
 ### FRIDAY, March 7, 2014
 
+* Presentation in DNSOP meeting
 * 11:30 am Post mortem with team, Location: TBD
