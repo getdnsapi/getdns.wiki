@@ -26,4 +26,4 @@ Please update with activities (e.g. meetings, talks, meals) related to getdns ap
 * Presentation in DNSOP meeting
 * 11:30 am Post mortem with team, Location: TBD
 
-     Mail sent proposing Cafe location
+     Mail sent to Paul to see if he can join us 11:30-11:50
