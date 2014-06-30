@@ -1,5 +1,10 @@
 While the implementation attempts to adhere to the [getdns API specification](http://vpnc.org/getdns-api/) as close as possible, there are a few implementation details that must be called out.  This page compliments the Unimplemented Features page.
 
+Synchronous API and timeouts
+----------------------------
+
+At the moment, request timeouts are not honored when doing synchronous calls.  See #10 
+
 Context Finalization
 --------------------
 
