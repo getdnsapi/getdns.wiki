@@ -3,7 +3,7 @@ While the implementation attempts to adhere to the [getdns API specification](ht
 Synchronous API and timeouts
 ----------------------------
 
-At the moment, request timeouts are not honored when doing synchronous calls.  See #10 
+At the moment, request timeouts are not honored when doing synchronous calls.  See issue #10 
 
 Context Finalization
 --------------------
