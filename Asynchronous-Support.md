@@ -43,9 +43,15 @@ The libev extension allows a context to attach to a `ev_loop`.  The event loop c
 Build-in Event Loop
 -----------------------
 
-The library has an built in event loop that can be used if none of the extensions for external event loops are used.  The library will execute requests and dispatch callbacks with a call to `getdns_context_run(getdns_context *context)`.
+The library has an built in event loop that can be used if none of the extensions for external event loops are used.  The library will execute requests and dispatch callbacks with a call to `getdns_context_run(getdns_context *context)`.  If an event loop extension is used, this will run the extension's eventloop.
+
+Non-blocking processing of callbacks can be performed with `getdns_context_get_num_pending_requests` and `getdns_context_process_async`; See below:
 
 ```
+/* Run the context's event loop until nothing more to do */
+void
+getdns_context_run(getdns_context *context);
+
 /*
  Get the number of outstanding asynchronous requests for a given context as well as the the amount of time until the next timeout.
  The next_timeout struct can be NULL.  If supplied and the number of outstanding requests is > 0, then the timeout represents the relative time until the next timeout.
@@ -126,7 +132,8 @@ struct getdns_eventloop_vmt {
 
 The following are functions used by the extension entry point to attach to a particular context.
 
-```/* set an event loop extension on the context */
+```
+/* set an event loop extension on the context */
 getdns_return_t
 getdns_context_set_eventloop(getdns_context* context,
     getdns_eventloop *eventloop);
