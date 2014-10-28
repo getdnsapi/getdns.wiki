@@ -6,11 +6,9 @@ Context Finalization
 Prior to issuing a DNS query with a context, all supported setters work properly and configure the context appropriately.  Upon issuing a query, the context is considered "finalized" and calling the following setters on the context will result in a `GETDNS_RETURN_CONTEXT_UPDATE_FAIL`
 
  - `getdns_context_set_resolution_type`
- - `getdns_context_set_namespaces`
  - `getdns_context_set_follow_redirects`
  - `getdns_context_set_dns_root_servers`
  - `getdns_context_set_suffix`
- - `getdns_context_set_upstream_recursive_servers`
 
 OPT Record Format
 -----------------
