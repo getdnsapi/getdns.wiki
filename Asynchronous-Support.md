@@ -75,7 +75,7 @@ The event loop integrations above all leverage the same event loop extension API
 
 ```
 /*
- A callback to indicate that a timeout has occurred
+ A callback to indicate that an event has occurred
 */
 typedef void (*getdns_eventloop_callback) (void* userarg);
 
