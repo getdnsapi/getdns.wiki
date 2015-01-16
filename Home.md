@@ -4,7 +4,7 @@ getdnsapi Community Wiki
 Introduction
 ------------
 
-This project is an implementation of the [getdns API specification](http://vpnc.org/getdns-api/).
+This project is an implementation of the [getdns API specification](https://getdnsapi.net/spec.html).
 
 Dependencies
 -----------
